@@ -1,0 +1,15 @@
+{
+  "name": "travel-agency",
+  "version": "1.0.0",
+  "description": "A landing page for a travel agency using Bootstrap components.",
+  "license": "ISC",
+  "author": "Darnel Eteno",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.8"
+  }
+}
