@@ -1,4 +1,4 @@
-// Gestion du menu burger pour les écrans mobiles
+// Management of the burger menu for mobile screens
 const menuBurgerIcon = document.getElementById("main-menu-burger");
 menuBurgerIcon.addEventListener("click", () => {
   const navMenuBurger = document.querySelector(".menu-burger");
@@ -17,4 +17,37 @@ menuBurgerIcon.addEventListener("click", () => {
       burgerCloseIcon.replaceWith(menuBurgerIcon);
     });
   }
+});
+
+// Management of the accordion for tours
+const accordion = document.querySelector("#tours-accordion");
+
+const buttons = accordion.querySelectorAll("button");
+
+buttons.forEach((button) => {
+  button.addEventListener("click", () => {
+    const isExpanded = button.getAttribute("aria-expanded") === "true";
+
+    // Close all accordion items
+    buttons.forEach((item) => {
+      const panelId = item.getAttribute("aria-controls");
+      const panel = document.getElementById(panelId);
+      const icon = item.querySelector(".accordion-icon");
+
+      item.setAttribute("aria-expanded", "false");
+      panel.hidden = true;
+      icon.classList.remove("rotate-180");
+    });
+
+    // Open the clicked accordion item if it was not already expanded
+    if (!isExpanded) {
+      const panelId = button.getAttribute("aria-controls");
+      const panel = document.getElementById(panelId);
+      const icon = button.querySelector(".accordion-icon");
+
+      button.setAttribute("aria-expanded", "true");
+      panel.hidden = false;
+      icon.classList.add("rotate-180");
+    }
+  });
 });
