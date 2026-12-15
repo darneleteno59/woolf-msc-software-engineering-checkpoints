@@ -13,10 +13,72 @@
     <link href="./public/styles/output.css" rel="stylesheet" />
     <title>Destinations - Travel Agency</title>
   </head>
-  <body>
-    <header class="header">
-      <div class="header-container">
-        <div class="header-content"></div>
+  <body class="bg-gray-100">
+    <header class="header relative bg-white">
+      <div class="header-container px-5 lg:px-10 py-4">
+        <div class="header-content flex justify-between items-center">
+          <div class="logo-brand text-2xl font-hanken-grotesk font-semibold">
+            Zyara
+          </div>
+
+          <div class="nav-menu font-geist text-base">
+            <nav class="nav-menu-app">
+              <!-- Menu mobile -->
+              <div class="nav-menu-burger">
+                <!-- Burger icon -->
+                <div
+                  class="burger-icon flex lg:hidden flex-col items-end gap-1 cursor-pointer"
+                >
+                  <div
+                    class="burger-bar burger-bar-top w-6 h-0.5 bg-black"
+                  ></div>
+                  <div
+                    class="burger-bar burger-bar-bottom w-6 h-0.5 bg-black"
+                  ></div>
+                </div>
+                <!-- Menu -->
+                <div
+                  class="menu-burger absolute top-16 right-0 left-0 bg-white p-4 border-t border-black hidden"
+                >
+                  <ul class="menu-burger-list flex flex-col gap-4">
+                    <li class="menu-burger-item">
+                      <a class="menu-burger-item-link" href="index.html"
+                        >Home</a
+                      >
+                    </li>
+                    <li class="menu-burger-item">
+                      <a class="menu-burger-item-link" href="#">Destinations</a>
+                    </li>
+                    <li class="menu-burger-item">
+                      <a class="menu-burger-item-link" href="#">Tours</a>
+                    </li>
+                    <li class="menu-burger-item">
+                      <a class="menu-burger-item-link" href="#">Contact</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Menu wrapper -->
+              <div class="nav-menu-wrapper hidden lg:block">
+                <ul class="menu-wrapper-list flex items-center gap-10">
+                  <li class="menu-wrapper-item">
+                    <a class="menu-wrapper-item-link" href="index.html">Home</a>
+                  </li>
+                  <li class="menu-wrapper-item">
+                    <a class="menu-wrapper-item-link" href="#">Destinations</a>
+                  </li>
+                  <li class="menu-wrapper-item">
+                    <a class="menu-wrapper-item-link" href="#">Tours</a>
+                  </li>
+                  <li class="menu-wrapper-item">
+                    <a class="menu-wrapper-item-link" href="#">Contact</a>
+                  </li>
+                </ul>
+              </div>
+            </nav>
+          </div>
+        </div>
       </div>
     </header>
 

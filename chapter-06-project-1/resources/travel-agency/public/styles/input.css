@@ -1,1 +1,7 @@
 @import "tailwindcss";
+
+@theme {
+  --font-boogaloo: Boogaloo, sans-serif;
+  --font-hanken-grotesk: Hanken Grotesk, sans-serif;
+  --font-geist: Geist, sans-serif;
+}
