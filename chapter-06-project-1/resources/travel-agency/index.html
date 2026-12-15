@@ -12,9 +12,14 @@
     />
     <link href="./public/styles/output.css" rel="stylesheet" />
     <script src="./public/js/index.js" defer></script>
+    <!-- Font Awesome -->
+    <script
+      src="https://kit.fontawesome.com/e6fbf7b295.js"
+      crossorigin="anonymous"
+    ></script>
     <title>Destinations - Travel Agency</title>
   </head>
-  <body class="bg-gray-100">
+  <body class="flex flex-col min-h-screen bg-gray-100">
     <header class="header relative bg-white">
       <div class="header-container px-5 lg:px-10 py-4">
         <div class="header-content flex justify-between items-center">
@@ -84,11 +89,98 @@
       </div>
     </header>
 
-    <main></main>
+    <main class="flex-1"></main>
 
-    <footer class="footer">
-      <div class="footer-container">
-        <div class="footer-content"></div>
+    <footer class="footer bg-white">
+      <div class="footer-container px-5 py-5 lg:p-10">
+        <div class="footer-content">
+          <div
+            class="flex flex-col lg:flex-row items-center lg:items-start gap-10 lg:gap-24 mb-10"
+          >
+            <!-- Footer Logo -->
+            <div
+              class="logo-brand text-2xl font-hanken-grotesk font-semibold text-center"
+            >
+              Zyara
+            </div>
+
+            <!-- Footer Navigation -->
+            <div class="footer-navigation font-geist">
+              <h3
+                class="footer-navigation-title text-center lg:text-left text-lg font-semibold text-gray-800 mb-5"
+              >
+                Navigation
+              </h3>
+              <ul
+                class="footer-navigation-list flex flex-col justify-center items-center lg:items-start gap-4"
+              >
+                <li class="footer-navigation-item">
+                  <a class="footer-navigation-item-link" href="index.html"
+                    >Home</a
+                  >
+                </li>
+                <li class="footer-navigation-item">
+                  <a class="footer-navigation-item-link" href="#"
+                    >Destinations</a
+                  >
+                </li>
+                <li class="footer-navigation-item">
+                  <a class="footer-navigation-item-link" href="#">Tours</a>
+                </li>
+
+                <li class="footer-navigation-item">
+                  <a class="footer-navigation-item-link" href="#">Contact</a>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Footer Social Media -->
+            <div class="footer-social-media">
+              <h3
+                class="footer-social-media-title text-center lg:text-left text-lg font-semibold text-gray-800 mb-5"
+              >
+                Social Media
+              </h3>
+              <div class="footer-social-media-icons flex lg:items-start gap-8">
+                <a
+                  class="footer-social-media-icon"
+                  href="https://facebook.com"
+                  target="_blank"
+                >
+                  <i class="fab fa-facebook-f text-lg"></i>
+                </a>
+                <a
+                  class="footer-social-media-icon"
+                  href="https://x.com"
+                  target="_blank"
+                >
+                  <i class="fab fa-twitter text-lg"></i>
+                </a>
+                <a
+                  class="footer-social-media-icon"
+                  href="https://instagram.com"
+                  target="_blank"
+                >
+                  <i class="fab fa-instagram text-lg"></i>
+                </a>
+                <a
+                  class="footer-social-media-icon"
+                  href="https://tiktok.com"
+                  target="_blank"
+                >
+                  <i class="fab fa-tiktok text-lg"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Footer Copyright -->
+          <div
+            class="footer-copyright font-geist text-sm text-gray-600 text-center"
+          >
+            &copy; 2026 Zyara Corp. All rights reserved.
+          </div>
+        </div>
       </div>
     </footer>
   </body>
