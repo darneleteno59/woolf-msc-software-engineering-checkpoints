@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Font styles -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist:ital,wght@0,100..900;1,100..900&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link href="./output.css" rel="stylesheet" />
+    <title>Fitness Store</title>
+  </head>
+  <body class="min-h-screen flex flex-col">
+    <header class="header bg-white">
+      <div class="header-container p-5">
+        <div
+          class="header-content flex flex-col lg:flex-row items-center justify-between gap-5 lg:gap-0"
+        >
+          <div class="logo-app">
+            <img
+              class="max-w-48"
+              src="../assets/images/logo-app.png"
+              alt="Fitness Store Logo of the app"
+            />
+          </div>
+          <div class="nav-header">
+            <nav class="nav-header-content">
+              <ul class="nav-header-list flex items-center gap-5">
+                <li class="nav-header-item">
+                  <a
+                    class="nav-header-link block text-[15px] font-geist hover:text-yellow-300"
+                    href="index.html"
+                    >Home</a
+                  >
+                </li>
+                <li class="nav-header-item">
+                  <a
+                    class="nav-header-link block text-[15px] font-geist hover:text-yellow-300"
+                    href="#products"
+                    >Products</a
+                  >
+                </li>
+                <li class="nav-header-item">
+                  <a
+                    class="nav-header-link block hover:text-yellow-300"
+                    href="#products"
+                    ><img src="../assets/icons/shopping-basket.svg" alt=""
+                  /></a>
+                </li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <section
+        class="hero min-h-screen bg-[url('../assets/images/hero-bg.jpg')] bg-right lg:bg-center bg-cover bg-no-repeat flex flex-col items-center justify-center gap-5 relative"
+      >
+        <h1
+          class="hero-title text-white text-3xl lg:text-4xl font-hanken-grotesk font-extrabold text-center"
+        >
+          Welcome to Our Online Store
+        </h1>
+        <p class="hero-description text-white font-geist text-center">
+          Discover the best products at unbeatable prices.
+        </p>
+        <a
+          href="#products"
+          class="btn-cta bg-yellow-400 px-10 py-2.5 text-sm font-geist font-medium rounded"
+          >Discover</a
+        >
+      </section>
+
+      <section class="products px-5 lg:px-10 py-10 lg:py-20" id="products">
+        <div class="products-container">
+          <div class="products-content">
+            <h2
+              class="products-title text-3xl lg:text-4xl font-hanken-grotesk font-bold text-center mb-10"
+            >
+              Our Products
+            </h2>
+            <div
+              class="product-list grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12"
+            >
+              <div class="product-item">
+                <img
+                  class="product-image w-full h-60 object-fill mb-3"
+                  src="../assets/images/product-1.jpg"
+                  alt="Product 1"
+                />
+                <h3 class="product-name mb-2 text-lg font-geist font-medium">
+                  Complete set of accessories
+                </h3>
+                <p class="product-description mb-2">
+                  Everything you need to build your home workout routine.
+                </p>
+                <p class="product-price mb-5 font-semibold text-lg">$49.99</p>
+                <a
+                  href="#"
+                  class="product-btn inline-block bg-yellow-400 px-10 py-2.5 text-sm font-geist font-medium capitalize rounded"
+                  >Shop now</a
+                >
+              </div>
+              <div class="product-item">
+                <img
+                  class="product-image w-full h-60 object-fill mb-3"
+                  src="../assets/images/product-2.jpg"
+                  alt="Product 1"
+                />
+                <h3 class="product-name mb-2 text-lg font-geist font-medium">
+                  Yoga mat and small dumbbells
+                </h3>
+                <p class="product-description mb-2 font-inter">
+                  Improve your flexibility and strength with this versatile
+                  fitness set.
+                </p>
+                <p class="product-price mb-5 font-semibold text-lg">$39.99</p>
+                <a
+                  href="#"
+                  class="product-btn inline-block bg-yellow-400 px-10 py-2.5 text-sm font-geist font-medium capitalize rounded"
+                  >Shop now</a
+                >
+              </div>
+              <div class="product-item">
+                <img
+                  class="product-image w-full h-60 object-fill mb-3"
+                  src="../assets/images/product-3.jpg"
+                  alt="Product 1"
+                />
+                <h3 class="product-name mb-2 text-lg font-geist font-medium">
+                  Dumbbells
+                </h3>
+                <p class="product-description mb-2">
+                  Build strength and tone your muscles with these versatile
+                  weights.
+                </p>
+                <p class="product-price mb-5 font-semibold text-lg">$29.99</p>
+                <a
+                  href="#"
+                  class="product-btn inline-block bg-yellow-400 px-10 py-2.5 text-sm font-geist font-medium capitalize rounded"
+                  >Shop now</a
+                >
+              </div>
+              <div class="product-item">
+                <img
+                  class="product-image w-full h-60 object-fill mb-3"
+                  src="../assets/images/product-4.jpg"
+                  alt="Product 1"
+                />
+                <h3 class="product-name mb-2 text-lg font-geist font-medium">
+                  Jump rope premium
+                </h3>
+                <p class="product-description mb-2">
+                  Take your cardio sessions to the next level with a premium
+                  jump rope.
+                </p>
+                <p class="product-price mb-5 font-semibold text-lg">$17.99</p>
+                <a
+                  href="#"
+                  class="product-btn inline-block bg-yellow-400 px-10 py-2.5 text-sm font-geist font-medium capitalize rounded"
+                  >Shop now</a
+                >
+              </div>
+              <div class="product-item">
+                <img
+                  class="product-image w-full h-60 object-fill mb-3"
+                  src="../assets/images/product-5.jpg"
+                  alt="Product 1"
+                />
+                <h3 class="product-name mb-2 text-lg font-geist font-medium">
+                  Ab wheel and Silicon Dumbbells
+                </h3>
+                <p class="product-description mb-2">
+                  Strengthen your core and train your muscles with this
+                  practical workout combo.
+                </p>
+                <p class="product-price mb-5 font-semibold text-lg">$34.99</p>
+                <a
+                  href="#"
+                  class="product-btn inline-block bg-yellow-400 px-10 py-2.5 text-sm font-geist font-medium capitalize rounded"
+                  >Shop now</a
+                >
+              </div>
+              <div class="product-item">
+                <img
+                  class="product-image w-full h-60 object-fill mb-3"
+                  src="../assets/images/product-6.jpg"
+                  alt="Product 1"
+                />
+                <h3 class="product-name mb-2 text-lg font-geist font-medium">
+                  Water bottle and jump rope
+                </h3>
+                <p class="product-description mb-2">
+                  Stay hydrated and keep moving with this essential fitness duo.
+                </p>
+                <p class="product-price mb-5 font-semibold text-lg">$24.99</p>
+                <a
+                  href="#"
+                  class="product-btn inline-block bg-yellow-400 px-10 py-2.5 text-sm font-geist font-medium capitalize rounded"
+                  >Shop now</a
+                >
+              </div>
+              <div class="product-item">
+                <img
+                  class="product-image w-full h-60 object-fill mb-3"
+                  src="../assets/images/product-7.jpg"
+                  alt="Product 1"
+                />
+                <h3 class="product-name mb-2 text-lg font-geist font-medium">
+                  Silicon Dumbbells
+                </h3>
+                <p class="product-description mb-2">
+                  Enjoy a comfortable grip and effective strength training at
+                  home.
+                </p>
+                <p class="product-price mb-5 font-semibold text-lg">$22.99</p>
+                <a
+                  href="#"
+                  class="product-btn inline-block bg-yellow-400 px-10 py-2.5 text-sm font-geist font-medium capitalize rounded"
+                  >Shop now</a
+                >
+              </div>
+              <div class="product-item">
+                <img
+                  class="product-image w-full h-60 object-fill mb-3"
+                  src="../assets/images/product-8.jpg"
+                  alt="Product 1"
+                />
+                <h3 class="product-name mb-2 text-lg font-geist font-medium">
+                  Hand gripper
+                </h3>
+                <p class="product-description mb-2">
+                  Improve your grip strength with this compact everyday training
+                  tool.
+                </p>
+                <p class="product-price mb-5 font-semibold text-lg">$12.99</p>
+                <a
+                  href="#"
+                  class="product-btn inline-block bg-yellow-400 px-10 py-2.5 text-sm font-geist font-medium capitalize rounded"
+                  >Shop now</a
+                >
+              </div>
+              <div class="product-item">
+                <img
+                  class="product-image w-full h-60 object-fill mb-3"
+                  src="../assets/images/product-9.jpg"
+                  alt="Product 1"
+                />
+                <h3 class="product-name mb-2 text-lg font-geist font-medium">
+                  Jump rope classic
+                </h3>
+                <p class="product-description mb-2">
+                  A simple and effective way to boost endurance and burn energy.
+                </p>
+                <p class="product-price mb-5 font-semibold text-lg">$9.99</p>
+                <a
+                  href="#"
+                  class="product-btn inline-block bg-yellow-400 px-10 py-2.5 text-sm font-geist font-medium capitalize rounded"
+                  >Shop now</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer bg-white border-t">
+      <div class="footer-container px-5 py-10">
+        <div
+          class="footer-content flex flex-col justify-center items-center gap-10"
+        >
+          <div class="logo-app">
+            <img
+              class="max-w-48"
+              src="../assets/images/logo-app.png"
+              alt="Fitness Store Logo of the app"
+            />
+          </div>
+
+          <div class="footer-navigation">
+            <h3
+              class="footer-navigation-title font-hanken-grotesk mb-5 text-lg font-semibold"
+            >
+              Navigation
+            </h3>
+            <ul class="footer-navigation-list text-center">
+              <li class="footer-navigation-item mb-3">
+                <a
+                  class="footer-navigation-link text-sm font-geist hover:text-yellow-300"
+                  href="index.html"
+                  >Home</a
+                >
+              </li>
+              <li class="footer-navigation-item mb-3">
+                <a
+                  class="footer-navigation-link text-sm font-geist hover:text-yellow-300"
+                  href="#products"
+                  >Products</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer-copyright">
+            <p class="text-gray-800 text-sm font-geist italic">
+              &copy; 2026 Online Store. All rights reserved.
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

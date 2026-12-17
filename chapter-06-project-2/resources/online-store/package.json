@@ -1,0 +1,17 @@
+{
+  "name": "online-store",
+  "version": "1.0.0",
+  "description": "Responsive landing page for an online store.",
+  "license": "ISC",
+  "author": "Darnel Eteno",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
