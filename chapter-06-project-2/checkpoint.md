@@ -1,3 +1,10 @@
+### What You're Aiming For
+
+**Project : Responsive Store Landing Page Design**
+
+**Objective:**
+
+Create a responsive landing page for an online store. The landing page should include a header, product section, and a footer. Focus on making the design visually appealing, and ensure that it looks good on various screen sizes..
 
 ### Instructions
 
