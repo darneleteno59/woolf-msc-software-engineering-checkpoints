@@ -1,0 +1,12 @@
+{
+  "name": "online-store",
+  "version": "1.0.0",
+  "description": "Responsive landing page for an online store.",
+  "license": "ISC",
+  "author": "Darnel Eteno",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
